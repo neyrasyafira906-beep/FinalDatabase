@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.FinalDatabase" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#263D73</item>
+        <item name="colorPrimaryDark">#1B2C55</item>
+        <item name="colorAccent">#E62935</item>
+    </style>
+</resources>
